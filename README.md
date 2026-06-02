@@ -80,7 +80,6 @@ A theoretical framework for complex ML classification with any number of classes
 I'm available for **freelance projects** and **consulting** in healthcare AI.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/mauronievasoffidani/)
-- 🌐 Personal website — *coming soon*
 
 ---
 
