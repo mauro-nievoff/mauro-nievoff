@@ -36,8 +36,8 @@ Over **7+ years** in the industry I've worked across knowledge graphs, medical N
 
 ### 🏥 [MultiCaRe Dataset](https://github.com/mauro-nievoff/MultiCaRe_Dataset)
 An open-source multimodal clinical case dataset built from PubMed Central case reports.
-- **131,000+** clinical cases · **100,000+** articles · **221,000+** medical images · **140+** image classes
-- Version 3.1 (December 2026) on [Zenodo](https://doi.org/10.5281/zenodo.10079369) · published in [MDPI Data](https://doi.org/10.3390/data10080123)
+- **421,000+** clinical cases · **325,000+** articles · **892,000+** medical images · **140+** image classes
+- Version 3.2 (December 2026) on [Zenodo](https://doi.org/10.5281/zenodo.10079369) · published in [MDPI Data](https://doi.org/10.3390/data10080123)
 - **Coming next:** MultiCaRe-RAG (embeddings for semantic search and RAG) and MultiCaRe-GraphRAG, an ontology-backed knowledge graph of clinical case reports
 
 ### 🌐 [multiversity](https://github.com/mauro-nievoff/multiversity)
