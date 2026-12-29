@@ -7,7 +7,7 @@
 *I build knowledge graphs and AI systems for healthcare*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauronievasoffidani/)
-[![MultiCaRe](https://img.shields.io/badge/Zenodo-MultiCaRe_v3.1-1682D4?style=flat&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.10079369)
+[![MultiCaRe](https://img.shields.io/badge/Zenodo-MultiCaRe_v3.2-1682D4?style=flat&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.10079369)
 ![Location](https://img.shields.io/badge/Argentina-🇦🇷-lightgrey?style=flat)
 
 </div>
